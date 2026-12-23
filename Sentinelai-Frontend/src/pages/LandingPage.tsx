@@ -73,13 +73,20 @@ export function LandingPage() {
         </nav>
         <div className="landing-nav-actions">
           <Link to="/agents/deploy" className="nav-login">
-            Download agent
+            <span className="hidden md:inline-block">
+              Download 
+            </span>
+            {" "}
+             Agent 
           </Link>
-          <Link to="/login" className="nav-login">
+          <Link to="/login" className="nav-login hidden md:inline-block">
             Sign in
           </Link>
           <Link to="/dashboard" className="btn btn-primary btn-sm">
-            Open console <ArrowUpRight size={14} />
+            <span className="hidden md:inline-block">
+            Open 
+            </span>
+            console <ArrowUpRight size={14} />
           </Link>
         </div>
       </header>
