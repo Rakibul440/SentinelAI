@@ -1,0 +1,8 @@
+# Sentinel Agent - Stage 1 dependencies
+
+# No additional runtime dependencies required.
+
+# Development dependencies are defined in pyproject.toml.
+
+# Install them using:
+# python -m pip install -e ".[dev]"
